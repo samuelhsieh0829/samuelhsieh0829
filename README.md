@@ -4,7 +4,9 @@
 <h3 align="center">A backend developer from Taiwan & Teaching and Network Administration Officer at CKCSC 37th.</h3>
 
 ## 🚀 About Me
-I'm a developer passionate about **Discord bots**, **Flask**, **Arduino projects**, and **Docker**. I enjoy working on innovative projects, from **Minecraft server management** to **custom gaming hardware**.
+I'm a developer passionate about **Discord bots**, **Flask**, **Arduino projects**, and **Docker** deploying everything. I enjoy working on innovative projects, from **Minecraft server management** to **custom gaming hardware**. <br>
+Also I'm learning frontend development, This is my own [website](https://itzowo.net).<br>
+Btw, I use Arch :D
 
 ## 🛠️ Technologies & Tools  
 - **Backend:** Flask, Python, MongoDB  
