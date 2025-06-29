@@ -21,6 +21,7 @@ Btw, I use Arch :D
 - 👀 **Valorant Match Tracker Discord Bot** (discord.py, Requests, MongoDB)
 - 📂 **Copypasta API** (Flask, JSON, MongoDB)
 - 📞 **P2P Voice Chat** (PyAudio, socket, Flask, UDP NAT Hole punching)
+- 👓 **Ganzin Eye Tracking Project** (Ganzin Sol SDK, Requests, Flask...)
 - and more...
 
 <h3 align="left">Languages and Tools:</h3>
