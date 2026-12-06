@@ -1,34 +1,63 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Samuel</h1>
+<h3 align="center">CS freshman @ Fu Jen Catholic University 🇹🇼 · backend dev · rhythm-game hardware tinkerer</h3>
 
-<h1 align="center">Hi 👋, I'm samuelhsieh</h1>
-<h3 align="center">A backend developer from Taiwan & Teaching and Network Administration Officer at CKCSC 37th.</h3>
+<p align="center">
+  <a href="https://itzowo.net">🌐 Website</a> ·
+  <a href="https://instagram.com/e04._.40e">📸 Instagram</a>
+</p>
 
-## 🚀 About Me
-I'm a developer passionate about **Discord bots**, **Flask**, **Arduino projects**, and **Docker** deploying everything. I enjoy working on innovative projects, from **Minecraft server management** to **custom gaming hardware**. <br>
-Also I'm learning frontend development, This is my own [website](https://itzowo.net).<br>
-Btw, I use Arch :D
+---
 
-## 🛠️ Technologies & Tools  
-- **Backend:** Flask, Python, MongoDB  
-- **Frontend:** HTML, JavaScript (Some experience)
-- **Embedded:** Arduino, NRF24L01, MPU6050  
-- **DevOps:** Docker, Docker Compose  
-- **Other:** MCRcon, Discord.py, OpenAI
+## 👨‍💻 About me
 
-## 🔧 Projects I'm Working On  
-- 🎵 **Discord Music Bot** (YouTube API, discord.py)
-- 🎮 **Custom Gaming Hardware** (Arduino-based motion control)
-- 👀 **Valorant Match Tracker Discord Bot** (discord.py, Requests, MongoDB)
-- 📂 **Copypasta API** (Flask, JSON, MongoDB)
-- 📞 **P2P Voice Chat** (PyAudio, socket, Flask, UDP NAT Hole punching)
-- 👓 **Ganzin Eye Tracking Project** (Ganzin Sol SDK, Requests, Flask...)
-- and more...
+- 🎓 First-year Computer Science student at **Fu Jen Catholic University** (輔仁大學), Taiwan.
+- 🏫 Formerly Teaching & Network Administration Officer at **CKCSC 37th** (high school days).
+- 🕹️ **Right now:** designing controllers for rhythm-game cabinets, because apparently the best way to get better at a game is to over-engineer the hardware first.
+- 🐍 **By default:** I write backend things: Python, Flask, Docker, and the occasional Discord bot.
+- 💬 **Best way to say hi:** [Instagram](https://instagram.com/e04._.40e). Strangers welcome.
+- 🐧 Btw, I use Arch. (In spirit.)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+## 🔧 What I'm working on
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=samuelhsieh0829&show_icons=true&locale=en&layout=compact" alt="samuelhsieh0829" /></p>
+- 🎮 **Rhythm-game controllers**: designing and building custom controllers for arcade-style music games. More on my [website](https://itzowo.net).
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=samuelhsieh0829&show_icons=true&locale=en" alt="samuelhsieh0829" /></p>
+## 🛠️ Tech stack
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=samuelhsieh0829&" alt="samuelhsieh0829" /></p>
+- **Backend:** Python, Flask, MongoDB
+- **Hardware:** Arduino (C++), NRF24L01, MPU6050
+- **DevOps:** Docker, Docker Compose, Linux
+- **Web:** HTML, JavaScript (we're on speaking terms)
+- **Other:** discord.py, OpenAI API, MCRcon
+
+<p align="left">
+  <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40"/></a>
+  <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" alt="Flask" title="Flask" width="40" height="40"/></a>
+  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" title="MongoDB" width="40" height="40"/></a>
+  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="40" height="40"/></a>
+  <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" alt="Arduino" title="Arduino" width="40" height="40"/></a>
+  <a href="https://isocpp.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++" width="40" height="40"/></a>
+  <a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="40" height="40"/></a>
+  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40"/></a>
+  <a href="https://developer.mozilla.org/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="40" height="40"/></a>
+  <a href="https://developer.mozilla.org/docs/Web/HTML" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" title="HTML5" width="40" height="40"/></a>
+</p>
+
+## 🧰 Earlier projects
+
+<details>
+<summary>Click to expand (the full list lives on my website)</summary>
+
+<br>
+
+- 🎵 **Discord Music Bot**: YouTube API, discord.py
+- 🎮 **Custom Gaming Hardware**: Arduino-based motion control (NRF24L01, MPU6050)
+- 👀 **Valorant Match Tracker Bot**: discord.py, Requests, MongoDB
+- 📂 **Copypasta API**: Flask, JSON, MongoDB
+- 📞 **P2P Voice Chat**: PyAudio, sockets, UDP NAT hole punching
+- 👓 **Ganzin Eye Tracking Project**: Ganzin Sol SDK, Requests, Flask
+
+</details>
+
+---
+
+<p align="center"><sub>Found me through a Reel? Hi! The code lives here, the chaos lives on Instagram.</sub></p>
